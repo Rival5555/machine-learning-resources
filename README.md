@@ -33,17 +33,17 @@ The collection is useful for beginners building foundations, practitioners revis
 
 ## Learning Categories
 
-| Category | What you can study | Location |
-| --- | --- | --- |
-| Machine learning and deep learning | Regression, classification, SVMs, tree-based methods, neural networks, CNNs, TensorFlow, PyTorch, NLP, transformers, LLMs, and computer vision | [`ML & DL/`](./ML%20%26%20DL/) |
-| Data science and statistics | Data-science foundations, SQL, probability, statistics, analytics, and a 2024 roadmap | [`Data Science notes/`](./Data%20Science%20notes/) |
-| Mathematics for ML | Linear algebra, calculus, vector calculus, and mathematical foundations | [`LA for ML/`](./LA%20for%20%20ML/) and [`ML & DL/`](./ML%20%26%20DL/) |
-| Practical ML labs | Model evaluation, anomaly detection, K-means, and collaborative-filtering assignments | [`ML & DL/labs/`](./ML%20%26%20DL/labs/) |
-| Research papers | Deep learning, deepfakes, face swapping, crowd counting, age and gender prediction, and attention-based models | [`Research papers/`](./Research%20papers/) |
-| MLOps and delivery | MLOps concepts, model training, CI/CD for ML, Git, GitHub, and Docker | [`mlops/`](./mlops/) and [`Docker resources/`](./Docker%20resources/) |
-| Cybersecurity and Linux | Ethical hacking, information security, Tor, Kali Linux, Linux programming, and Arch Linux setup | [`Cybersecurity/`](./Cybersecurity/) |
-| Software product management | Software processes, Agile practices, client needs, software requirements, glossaries, and course maps | [`software product management/`](./software%20product%20management/) |
-| Books and wider reading | Politics, history, economics, philosophy, religion, psychology, leadership, productivity, and society | [`Political Books/`](./Political%20Books/) |
+| Category                           | What you can study                                                                                                                             | Location                                                               |
+| ---------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------- |
+| Machine learning and deep learning | Regression, classification, SVMs, tree-based methods, neural networks, CNNs, TensorFlow, PyTorch, NLP, transformers, LLMs, and computer vision | [`ML & DL/`](./ML%20%26%20DL/)                                         |
+| Data science and statistics        | Data-science foundations, SQL, probability, statistics, analytics, and a 2024 roadmap                                                          | [`Data Science notes/`](./Data%20Science%20notes/)                     |
+| Mathematics for ML                 | Linear algebra, calculus, vector calculus, and mathematical foundations                                                                        | [`LA for ML/`](./LA%20for%20%20ML/) and [`ML & DL/`](./ML%20%26%20DL/) |
+| Practical ML labs                  | Model evaluation, anomaly detection, K-means, and collaborative-filtering assignments                                                          | [`ML & DL/labs/`](./ML%20%26%20DL/labs/)                               |
+| Research papers                    | Deep learning, deepfakes, face swapping, crowd counting, age and gender prediction, and attention-based models                                 | [`Research papers/`](./Research%20papers/)                             |
+| MLOps and delivery                 | MLOps concepts, model training, CI/CD for ML, Git, GitHub, and Docker                                                                          | [`mlops/`](./mlops/) and [`Docker resources/`](./Docker%20resources/)  |
+| Cybersecurity and Linux            | Ethical hacking, information security, Tor, Kali Linux, Linux programming, and Arch Linux setup                                                | [`Cybersecurity/`](./Cybersecurity/)                                   |
+| Software product management        | Software processes, Agile practices, client needs, software requirements, glossaries, and course maps                                          | [`software product management/`](./software%20product%20management/)   |
+| Books and wider reading            | Politics, history, economics, philosophy, religion, psychology, leadership, productivity, and society                                          | [`Political Books/`](./Political%20Books/)                             |
 
 ## Repository Structure
 
@@ -71,47 +71,47 @@ The `.temp` files in `Cybersecurity/` and `DataScience/` are retained repository
 
 ### Foundations and study planning
 
-| Resource | Type | Link |
-| --- | --- | --- |
-| Data Science Roadmap 2024 | Roadmap PDF | [`DS_2024_Roadmap.pdf`](./Data%20Science%20notes/data-science-roadmap-2024/DS_2024_Roadmap.pdf) |
-| LinkedIn Checklist | Career checklist PDF | [`LinkedIn Checklist.pdf`](./Data%20Science%20notes/data-science-roadmap-2024/LinkedIn%20Checklist.pdf) |
-| Resume Checklist | Career checklist PDF | [`Resume Checklist.pdf`](./Data%20Science%20notes/data-science-roadmap-2024/Resume%20Checklist.pdf) |
-| Foundations of Data Science | Notes / reference PDF | [`Foundations_of_Data_Science.pdf`](./Data%20Science%20notes/Foundations_of_Data_Science.pdf) |
+| Resource                                    | Type                     | Link                                                                                                                                      |
+| ------------------------------------------- | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------- |
+| Data Science Roadmap 2024                   | Roadmap PDF              | [`DS_2024_Roadmap.pdf`](./Data%20Science%20notes/data-science-roadmap-2024/DS_2024_Roadmap.pdf)                                           |
+| LinkedIn Checklist                          | Career checklist PDF     | [`LinkedIn Checklist.pdf`](./Data%20Science%20notes/data-science-roadmap-2024/LinkedIn%20Checklist.pdf)                                   |
+| Resume Checklist                            | Career checklist PDF     | [`Resume Checklist.pdf`](./Data%20Science%20notes/data-science-roadmap-2024/Resume%20Checklist.pdf)                                       |
+| Foundations of Data Science                 | Notes / reference PDF    | [`Foundations_of_Data_Science.pdf`](./Data%20Science%20notes/Foundations_of_Data_Science.pdf)                                             |
 | Statistics & Probability for Data Analytics | Statistics reference PDF | [`Statistics & Probability For Data Analytics.pdf`](./Data%20Science%20notes/Statistics%20%26%20Probability%20For%20Data%20Analytics.pdf) |
 
 ### Machine learning, deep learning, and tools
 
-| Resource | Type | Link |
-| --- | --- | --- |
-| Python for ML | Python / ML notes PDF | [`Python For ML.pdf`](./ML%20%26%20DL/Python%20For%20ML.pdf) |
-| Mathematics of Machine Learning | Mathematics reference PDF | [`Mathematics of Machine Learning.pdf`](./ML%20%26%20DL/Mathematics%20of%20Machine%20Learning.pdf) |
-| Supervised and Unsupervised Learning | ML concepts PDF | [`Supervised and Unsupervised Learning.pdf`](./ML%20%26%20DL/Supervised%20and%20Unsupervised%20Learning.pdf) |
-| Neural Network Classification with TensorFlow | Framework tutorial PDF | [`Neural Network Classification with TensorFlow.pdf`](./ML%20%26%20DL/Neural%20Network%20Classification%20with%20TensorFlow.pdf) |
-| PyTorch neural network classification | Framework tutorial PDF | [`Pytorch neural network classification .pdf`](./ML%20%26%20DL/Pytorch%20neural%20network%20classification%20.pdf) |
-| Natural Language Processing | NLP reference PDF | [`Natural Language Processing.pdf`](./ML%20%26%20DL/Natural%20Language%20Processing.pdf) |
-| A Beginner's Guide to Fine-Tuning LLMs | LLM guide PDF | [`A Beginner's Guide to Fine Tuning LLMs.pdf`](./ML%20%26%20DL/A%20Beginner%27s%20Guide%20to%20Fine%20Tuning%20LLMs.pdf) |
-| Scikit-learn Notes | Library notes PDF | [`Scikit learn Notes.pdf`](./ML%20%26%20DL/Scikit%20learn%20Notes.pdf) |
+| Resource                                      | Type                      | Link                                                                                                                             |
+| --------------------------------------------- | ------------------------- | -------------------------------------------------------------------------------------------------------------------------------- |
+| Python for ML                                 | Python / ML notes PDF     | [`Python For ML.pdf`](./ML%20%26%20DL/Python%20For%20ML.pdf)                                                                     |
+| Mathematics of Machine Learning               | Mathematics reference PDF | [`Mathematics of Machine Learning.pdf`](./ML%20%26%20DL/Mathematics%20of%20Machine%20Learning.pdf)                               |
+| Supervised and Unsupervised Learning          | ML concepts PDF           | [`Supervised and Unsupervised Learning.pdf`](./ML%20%26%20DL/Supervised%20and%20Unsupervised%20Learning.pdf)                     |
+| Neural Network Classification with TensorFlow | Framework tutorial PDF    | [`Neural Network Classification with TensorFlow.pdf`](./ML%20%26%20DL/Neural%20Network%20Classification%20with%20TensorFlow.pdf) |
+| PyTorch neural network classification         | Framework tutorial PDF    | [`Pytorch neural network classification .pdf`](./ML%20%26%20DL/Pytorch%20neural%20network%20classification%20.pdf)               |
+| Natural Language Processing                   | NLP reference PDF         | [`Natural Language Processing.pdf`](./ML%20%26%20DL/Natural%20Language%20Processing.pdf)                                         |
+| A Beginner's Guide to Fine-Tuning LLMs        | LLM guide PDF             | [`A Beginner's Guide to Fine Tuning LLMs.pdf`](./ML%20%26%20DL/A%20Beginner%27s%20Guide%20to%20Fine%20Tuning%20LLMs.pdf)         |
+| Scikit-learn Notes                            | Library notes PDF         | [`Scikit learn Notes.pdf`](./ML%20%26%20DL/Scikit%20learn%20Notes.pdf)                                                           |
 
 ### Practical notebooks
 
-| Notebook | Focus | Link |
-| --- | --- | --- |
-| Model Evaluation and Selection | Evaluation and model selection | [`C2W3_Lab_01_Model_Evaluation_and_Selection.ipynb`](./ML%20%26%20DL/labs/C2W3_Lab_01_Model_Evaluation_and_Selection.ipynb) |
-| Anomaly Detection | Anomaly detection | [`C3_W1_Anomaly_Detection.ipynb`](./ML%20%26%20DL/labs/C3_W1_Anomaly_Detection.ipynb) |
-| K-Means Assignment | Clustering | [`C3_W1_KMeans_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W1_KMeans_Assignment.ipynb) |
-| Collaborative Filtering Assignment | Recommender systems | [`C3_W2_Collaborative_RecSys_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W2_Collaborative_RecSys_Assignment.ipynb) |
-| Recommender Systems Neural Network Assignment | Recommender systems | [`C3_W2_RecSysNN_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W2_RecSysNN_Assignment.ipynb) |
-| Course assignment | ML assignment material | [`C3_W3_A1_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W3_A1_Assignment.ipynb) |
+| Notebook                                      | Focus                          | Link                                                                                                                        |
+| --------------------------------------------- | ------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| Model Evaluation and Selection                | Evaluation and model selection | [`C2W3_Lab_01_Model_Evaluation_and_Selection.ipynb`](./ML%20%26%20DL/labs/C2W3_Lab_01_Model_Evaluation_and_Selection.ipynb) |
+| Anomaly Detection                             | Anomaly detection              | [`C3_W1_Anomaly_Detection.ipynb`](./ML%20%26%20DL/labs/C3_W1_Anomaly_Detection.ipynb)                                       |
+| K-Means Assignment                            | Clustering                     | [`C3_W1_KMeans_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W1_KMeans_Assignment.ipynb)                                       |
+| Collaborative Filtering Assignment            | Recommender systems            | [`C3_W2_Collaborative_RecSys_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W2_Collaborative_RecSys_Assignment.ipynb)           |
+| Recommender Systems Neural Network Assignment | Recommender systems            | [`C3_W2_RecSysNN_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W2_RecSysNN_Assignment.ipynb)                                   |
+| Course assignment                             | ML assignment material         | [`C3_W3_A1_Assignment.ipynb`](./ML%20%26%20DL/labs/C3_W3_A1_Assignment.ipynb)                                               |
 
 ### Research and engineering practice
 
-| Area | Examples | Link |
-| --- | --- | --- |
-| Research papers | Attention, DeepSeek-R1, deepfakes, face swapping, crowd counting, and age/gender prediction | [`Research papers/`](./Research%20papers/) |
-| MLOps | MLOps concepts, model training, CI/CD, and Git/GitHub | [`mlops/`](./mlops/) |
-| Docker | Four chapter resources | [`Docker resources/`](./Docker%20resources/) |
-| Cybersecurity | Security, Linux, Tor, Kali Linux, and ethical hacking | [`Cybersecurity/`](./Cybersecurity/) |
-| Software product management | Three course areas with course maps and glossaries | [`software product management/`](./software%20product%20management/) |
+| Area                        | Examples                                                                                    | Link                                                                 |
+| --------------------------- | ------------------------------------------------------------------------------------------- | -------------------------------------------------------------------- |
+| Research papers             | Attention, DeepSeek-R1, deepfakes, face swapping, crowd counting, and age/gender prediction | [`Research papers/`](./Research%20papers/)                           |
+| MLOps                       | MLOps concepts, model training, CI/CD, and Git/GitHub                                       | [`mlops/`](./mlops/)                                                 |
+| Docker                      | Four chapter resources                                                                      | [`Docker resources/`](./Docker%20resources/)                         |
+| Cybersecurity               | Security, Linux, Tor, Kali Linux, and ethical hacking                                       | [`Cybersecurity/`](./Cybersecurity/)                                 |
+| Software product management | Three course areas with course maps and glossaries                                          | [`software product management/`](./software%20product%20management/) |
 
 <details>
 <summary>Browse the complete collection by directory</summary>
